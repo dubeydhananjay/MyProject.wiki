@@ -14,11 +14,15 @@
 
  -CSS 3
 
-Middle
+* Middle
 
-Hibernate
-Back
+-Hibernate
 
-Spring MVC
-Spring Security
-Spring Webflow
+* Back End
+
+
+-Spring MVC
+
+-Spring Security
+
+-Spring Webflow
