@@ -16,13 +16,13 @@
 
 * Middle
 
--Hibernate
+ -Hibernate
 
 * Back End
 
 
--Spring MVC
+ -Spring MVC
 
--Spring Security
+ -Spring Security
 
--Spring Webflow
+ -Spring Webflow
