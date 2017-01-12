@@ -1,12 +1,12 @@
 # Technologies Used
 
-* Front End
-1. AngularJS
-2. Javascript / Jquery
-3. JSP
-4. BootStrap
-5. HTML5
-6. CSS 3
+*** Front End**
+ -AngularJS
+ -Javascript / Jquery
+ -JSP
+ -BootStrap
+ -HTML5
+ -CSS 3
 
 Middle
 
